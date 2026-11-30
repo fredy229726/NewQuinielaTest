@@ -1,4 +1,3 @@
-// ⚠️ Pega aquí el mismo ID de tu Sheet que ya tenías funcionando
 const SHEET_ID = '1rjxTkDtMvTQGPLsTVCjXwylJr1t83M4LMNk3kWiCQEI';
 const HOJAS_GRUPOS = ['Grupo A', 'Grupo B', 'Grupo C', 'Grupo D'];
 const COLUMNAS_POR_FILA = 5;
@@ -162,7 +161,6 @@ function buscarPicksEquipo(nombreBuscado, { pokedex, tablasGrupos }) {
   return [];
 }
 
-// 👇 Aquí quedó agregado el onerror con doble respaldo automático
 function construirTablaHTML(picks) {
   let filas = '';
   for (let i = 0; i < picks.length; i += COLUMNAS_POR_FILA) {
