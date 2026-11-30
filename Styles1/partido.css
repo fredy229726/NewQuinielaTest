@@ -27,6 +27,16 @@
     height: 100%;
 }
 
+.pokemon {
+    flex: 1;
+    text-align: center;
+}
+
+.pokemon img {
+    width: auto;
+    height: 50px;
+}
+
 .vs {
     flex: 0 0 auto;
     margin: 0 20px;
