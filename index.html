@@ -27,6 +27,9 @@
     <link rel="stylesheet" href="Styles1/container.css">
     <link rel="stylesheet" href="Styles1/partido.css">
     <link rel="stylesheet" href="Styles1/intput.css">
+    <link rel="stylesheet" href="Styles1/table2.css">
+    <link rel="stylesheet" href="Styles1/modal.css">
+    <link rel="stylesheet" href="Styles1/neon.css">
 </head>
 
 <body>
@@ -44,49 +47,49 @@
     <div class="container">
         <main>
             <section id="inicio">
-                <h1>Eliminatoria Copa Retro</h1>
+                <h1>Jornada 1 Super Grupo</h1>
                 <div class="partido">
                     <div class="logo-equipo">
-                        <input type="radio" name="ganador1" id="jugador1" value="Flygon Flygon-Dunes-Masters">
+                        <input type="radio" name="ganador1" id="jugador1" value="black-sheeps">
                         <label for="jugador1">
-                            <img src="CopaRetro/Flygon Dunes Masters.webp" alt="FlygonDunesMasters">
-                            <h2>Flygon Dune's Masters</h2>
-                            <h2>(Juan Sebastián Márquez)</h2>
+                            <img src="11va Temp/1raDiv/black sheeps.webp" alt="BlackSheeps">
+                            <h2>Black Sheeps</h2>
                         </label>
+                        <button class="btn-stats" type="button" data-jugador="blacksheeps" data-nombre="Black Sheeps"><span>Pick</span><i></i></button>
                     </div>
                     <div class="vs">
                         <h2>VS</h2>
                     </div>
                     <div class="logo-equipo">
-                        <input type="radio" name="ganador1" id="jugador2" value="Purple Flare Omnius">
+                        <input type="radio" name="ganador1" id="jugador2" value="RealOrder">
                         <label for="jugador2">
-                            <img src="CopaRetro/Purple Flare Omnius.webp" alt="PurpleFlareOmnius">
-                            <h2>Purple Flare Omnius</h2>
-                            <h2>(Luis Fernando Puga)</h2>
+                            <img src="11va Temp/1raDiv/Real Order.webp" alt="RealOrder">
+                            <h2>Sirfetch'd Real Order</h2>
                         </label>
+                        <button class="btn-stats" type="button" data-jugador="realorder" data-nombre="Sirfetch'd Real Order"><span>Pick</span><i></i></button>
                     </div>
                 </div>
                 <div class="partido">
                     <div class="logo-equipo">
-                        <input type="radio" name="ganador2" id="jugador3" value="Metanoide">
+                        <input type="radio" name="ganador2" id="jugador3" value="golden-soul">
                         <label for="jugador3">
-                            <img src="CopaRetro/metanoide.webp" alt="Metanoide">
-                            <h2>Metanoide</h2>
-                            <h2>(Alvarez Guillermo)</h2>
+                            <img src="11va Temp/1raDiv/golden soul.webp" alt="GoldenSoul">
+                            <h2>Golden Soul</h2>
                         </label>
+                        <button class="btn-stats" type="button" data-jugador="goldensoul" data-nombre="Golden Soul"><span>Pick</span><i></i></button>
                     </div>
                     <div class="vs">
                         <h2>VS</h2>
                     </div>
                     <div class="logo-equipo">
-                        <input type="radio" name="ganador2" id="jugador4" value="Potencia-Bruta">
+                        <input type="radio" name="ganador2" id="jugador4" value="Flygon-Dunes-Masters">
                         <label for="jugador4">
-                            <img src="CopaRetro/Potencia Bruta.webp" alt="PotenciaBruta">
-                            <h2>Potencia Bruta</h2>
-                            <h2>(Iker Alejandro AlRen)</h2>
+                            <img src="11va Temp/1raDiv/Flygon Dunes Masters.webp" alt="FlygonDunesMasters">
+                            <h2>Flygon Dunes Masters</h2>
                         </label>
+                        <button class="btn-stats" type="button" data-jugador="flygondunesmasters" data-nombre="Flygon Dune's Masters"><span>Pick</span><i></i></button>
                     </div>
-                </div><br><br><br>
+                </div>
                 <div>
                     <audio id="intro-sound" controls autoplay loop>
                         <source src="Logos/PokemonOpening1stGen.ogg" type="audio/ogg">
@@ -103,6 +106,17 @@
     <footer>
         <p>Unete al grupo en: <a href="https://www.facebook.com/groups/1765381460409727/?ref=share&mibextid=NSMWBT"><i class="fab fa-facebook"></i></a></p>
     </footer>
+
+    <dialog id="modal-stats" class="tarjeta-flotante">
+        <button id="cerrar-modal" class="btn-cerrar">✕</button>
+        <h3 id="titulo-jugador"></h3>
+        <div id="contenido-tablas"></div>
+    </dialog>
+
+    <script type="module" src="sheets2.js"></script>
+
+    <script type="module" src="script4.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
 
     <script type="module" src="script4.js"></script>
     <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
