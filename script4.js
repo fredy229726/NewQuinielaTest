@@ -45,11 +45,10 @@ btn.addEventListener('click', function() {
     const parametrosEmail = {
         nombre: nombreCapturado,
         ganador1: seleccionBatalla1.value,
-        ganador2: seleccionBatalla2.value
-
+        ganador2: seleccionBatalla2.value,
     }
 
-    addDoc(collection(db, "CopaRetro3"), parametrosEmail)
+    addDoc(collection(db, "TestLigaS1"), parametrosEmail)
     .then(() => {
         btn.value = 'CAPTURAR QUINIELA';
     
