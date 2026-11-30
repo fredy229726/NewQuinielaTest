@@ -1,0 +1,90 @@
+.btn-stats {
+  --clr: #FF3131; /* Color por defecto (rojo neón). Puedes cambiarlo por botón desde el HTML */
+  position: relative;
+  display: inline-block;
+  margin-top: 10px;
+  background: #444;
+  color: #fff;
+  text-transform: uppercase;
+  border: none;
+  letter-spacing: 0.08rem;
+  font-size: 0.75rem;
+  font-weight: bold;
+  padding: 0.55rem 1.2rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-stats:hover {
+  letter-spacing: 0.14rem;
+  background: var(--clr);
+  color: var(--clr);
+  transform: scale(1.05);
+  animation: box 3s infinite;
+}
+
+.btn-stats::before {
+  content: "";
+  position: absolute;
+  inset: 2px;
+  background: #272822;
+}
+
+.btn-stats span {
+  position: relative;
+  z-index: 1;
+}
+
+.btn-stats i {
+  position: absolute;
+  inset: 0;
+  display: block;
+}
+
+.btn-stats i::before {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 2px;
+  left: 80%;
+  top: -2px;
+  border: 2px solid var(--clr);
+  background: #272822;
+  transition: 0.2s;
+}
+
+.btn-stats:hover i::before {
+  width: 15px;
+  left: 20%;
+  animation: move 3s infinite;
+}
+
+.btn-stats i::after {
+  content: "";
+  position: absolute;
+  width: 10px;
+  height: 2px;
+  left: 20%;
+  bottom: -2px;
+  border: 2px solid var(--clr);
+  background: #272822;
+  transition: 0.2s;
+}
+
+.btn-stats:hover i::after {
+  width: 15px;
+  left: 80%;
+  animation: move 3s infinite;
+}
+
+@keyframes move {
+  0%   { transform: translateX(0); }
+  50%  { transform: translateX(5px); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes box {
+  0%   { box-shadow: 0 0 0 transparent; }
+  50%  { box-shadow: 0 0 20px var(--clr); }
+  100% { box-shadow: 0 0 0 transparent; }
+}
