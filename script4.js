@@ -29,9 +29,25 @@ btn.addEventListener('click', function() {
 
     const seleccionBatalla1 = document.querySelector('input[name="ganador1"]:checked');
     const seleccionBatalla2 = document.querySelector('input[name="ganador2"]:checked');
+    const seleccionBatalla3 = document.querySelector('input[name="ganador3"]:checked');
+    const seleccionBatalla4 = document.querySelector('input[name="ganador4"]:checked');
+    const seleccionBatalla5 = document.querySelector('input[name="ganador5"]:checked');
+    const seleccionBatalla6 = document.querySelector('input[name="ganador6"]:checked');
+    const seleccionBatalla7 = document.querySelector('input[name="ganador7"]:checked');
+    const seleccionBatalla8 = document.querySelector('input[name="ganador8"]:checked');
+    const seleccionBatalla9 = document.querySelector('input[name="ganador9"]:checked');
+    const seleccionBatalla10 = document.querySelector('input[name="ganador10"]:checked');
+    const seleccionBatalla11 = document.querySelector('input[name="ganador11"]:checked');
+    const seleccionBatalla12 = document.querySelector('input[name="ganador12"]:checked');
+    const seleccionBatalla13 = document.querySelector('input[name="ganador13"]:checked');
+    const seleccionBatalla14 = document.querySelector('input[name="ganador14"]:checked');
     const nombreCapturado = document.getElementById('nombre').value;
 
-    if (!seleccionBatalla1 || !seleccionBatalla2 || !nombreCapturado) {
+    if (!seleccionBatalla1 || !seleccionBatalla2 || !seleccionBatalla3
+        || !seleccionBatalla4 || !seleccionBatalla5 || !seleccionBatalla6 || !seleccionBatalla7 
+        || !seleccionBatalla8 || !seleccionBatalla9 || !seleccionBatalla10 || !seleccionBatalla11 
+        || !seleccionBatalla12 || !seleccionBatalla13 || !seleccionBatalla14 || !nombreCapturado
+    ) {
         btn.value = 'CAPTURAR QUINIELA';
         Swal.fire({
             title: '¡Faltan Datos!',
@@ -44,11 +60,23 @@ btn.addEventListener('click', function() {
 
     const parametrosEmail = {
         nombre: nombreCapturado,
-        ganador1: seleccionBatalla1.value,
-        ganador2: seleccionBatalla2.value,
+        ganador01: seleccionBatalla1.value,
+        ganador02: seleccionBatalla2.value,
+        ganador03: seleccionBatalla3.value,
+        ganador04: seleccionBatalla4.value,
+        ganador05: seleccionBatalla5.value,
+        ganador06: seleccionBatalla6.value,
+        ganador07: seleccionBatalla7.value,
+        ganador08: seleccionBatalla8.value,
+        ganador09: seleccionBatalla9.value,
+        ganador10: seleccionBatalla10.value,
+        ganador11: seleccionBatalla11.value,
+        ganador12: seleccionBatalla12.value,
+        ganador13: seleccionBatalla13.value,
+        ganador14: seleccionBatalla14.value,
     }
 
-    addDoc(collection(db, "LigaS1"), parametrosEmail)
+    addDoc(collection(db, "TestLigaS2"), parametrosEmail)
     .then(() => {
         btn.value = 'CAPTURAR QUINIELA';
     
