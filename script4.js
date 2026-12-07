@@ -76,7 +76,7 @@ btn.addEventListener('click', function() {
         ganador14: seleccionBatalla14.value,
     }
 
-    addDoc(collection(db, "TestLigaS2"), parametrosEmail)
+    addDoc(collection(db, "LigaS2"), parametrosEmail)
     .then(() => {
         btn.value = 'CAPTURAR QUINIELA';
     
