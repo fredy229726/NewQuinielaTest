@@ -54,7 +54,7 @@ th {
     }
 
     .tabla-responsiva table {
-        table-layout: fixed;
+        table-layout: auto;
     }
 
     .tabla-responsiva th, 
