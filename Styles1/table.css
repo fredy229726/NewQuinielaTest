@@ -61,7 +61,8 @@ th {
     .tabla-responsiva td {
         padding: 4px 6px;
         font-size: 8px;
-        word-wrap: break-word;
+        white-space: nowrap;
+        word-break: normal;
     }
 
      table td {
