@@ -41,12 +41,16 @@ btn.addEventListener('click', function() {
     const seleccionBatalla12 = document.querySelector('input[name="ganador12"]:checked');
     const seleccionBatalla13 = document.querySelector('input[name="ganador13"]:checked');
     const seleccionBatalla14 = document.querySelector('input[name="ganador14"]:checked');
+    const seleccionBatalla15 = document.querySelector('input[name="ganador15"]:checked');
+    const seleccionBatalla16 = document.querySelector('input[name="ganador16"]:checked');
+    const seleccionBatalla17 = document.querySelector('input[name="ganador17"]:checked');
     const nombreCapturado = document.getElementById('nombre').value;
 
     if (!seleccionBatalla1 || !seleccionBatalla2 || !seleccionBatalla3
         || !seleccionBatalla4 || !seleccionBatalla5 || !seleccionBatalla6 || !seleccionBatalla7 
         || !seleccionBatalla8 || !seleccionBatalla9 || !seleccionBatalla10 || !seleccionBatalla11 
-        || !seleccionBatalla12 || !seleccionBatalla13 || !seleccionBatalla14 || !nombreCapturado
+        || !seleccionBatalla12 || !seleccionBatalla13 || !seleccionBatalla14 || !seleccionBatalla15
+        || !seleccionBatalla16 || !seleccionBatalla17 || !nombreCapturado
     ) {
         btn.value = 'CAPTURAR QUINIELA';
         Swal.fire({
@@ -74,9 +78,12 @@ btn.addEventListener('click', function() {
         ganador12: seleccionBatalla12.value,
         ganador13: seleccionBatalla13.value,
         ganador14: seleccionBatalla14.value,
+        ganador15: seleccionBatalla15.value,
+        ganador16: seleccionBatalla16.value,
+        ganador17: seleccionBatalla17.value,
     }
 
-    addDoc(collection(db, "LigaS3"), parametrosEmail)
+    addDoc(collection(db, "LigaS4"), parametrosEmail)
     .then(() => {
         btn.value = 'CAPTURAR QUINIELA';
     
